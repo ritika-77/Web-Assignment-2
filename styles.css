@@ -1,0 +1,139 @@
+/* ========== GLOBAL RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========== BASE STYLES ========== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fc;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ========== HEADER ========== */
+header {
+  background-color: #2a3d66;
+  color: #fff;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffd369;
+}
+
+/* ========== SECTIONS ========== */
+.section {
+  padding: 50px 20px;
+  border-bottom: 2px solid #ddd;
+  max-width: 900px;
+  margin: auto;
+}
+
+.section h2 {
+  font-size: 1.8rem;
+  color: #2a3d66;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.section p {
+  text-align: center;
+}
+
+/* ========== TABLE ========== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+  text-align: center;
+}
+
+th {
+  background-color: #2a3d66;
+  color: white;
+}
+
+/* ========== BUTTON ========== */
+.btn {
+  display: inline-block;
+  background-color: #2a3d66;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 20px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #3b4b7a;
+  transform: scale(1.05);
+}
+
+/* ========== HR ========== */
+hr {
+  margin: 40px auto;
+  width: 80%;
+  border: 1px solid #ccc;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  text-align: center;
+  background: #2a3d66;
+  color: white;
+  padding: 15px;
+  position: relative;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #2a3d66;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background 0.3s ease;
+}
+
+.back-to-top:hover {
+  background: #3c4d7a;
+}
